@@ -65,6 +65,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0200-number-of-islands](https://github.com/Paras172006/Leetcode-Submission/tree/master/0200-number-of-islands) |
 | [0209-minimum-size-subarray-sum](https://github.com/Paras172006/Leetcode-Submission/tree/master/0209-minimum-size-subarray-sum) |
 | [0219-contains-duplicate-ii](https://github.com/Paras172006/Leetcode-Submission/tree/master/0219-contains-duplicate-ii) |
+| [0303-range-sum-query-immutable](https://github.com/Paras172006/Leetcode-Submission/tree/master/0303-range-sum-query-immutable) |
 | [0542-01-matrix](https://github.com/Paras172006/Leetcode-Submission/tree/master/0542-01-matrix) |
 | [0643-maximum-average-subarray-i](https://github.com/Paras172006/Leetcode-Submission/tree/master/0643-maximum-average-subarray-i) |
 | [0695-max-area-of-island](https://github.com/Paras172006/Leetcode-Submission/tree/master/0695-max-area-of-island) |
@@ -105,6 +106,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0209-minimum-size-subarray-sum](https://github.com/Paras172006/Leetcode-Submission/tree/master/0209-minimum-size-subarray-sum) |
+| [0303-range-sum-query-immutable](https://github.com/Paras172006/Leetcode-Submission/tree/master/0303-range-sum-query-immutable) |
 | [1004-max-consecutive-ones-iii](https://github.com/Paras172006/Leetcode-Submission/tree/master/1004-max-consecutive-ones-iii) |
 ## Backtracking
 |  |
@@ -190,4 +192,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0062-unique-paths](https://github.com/Paras172006/Leetcode-Submission/tree/master/0062-unique-paths) |
+## Design
+|  |
+| ------- |
+| [0303-range-sum-query-immutable](https://github.com/Paras172006/Leetcode-Submission/tree/master/0303-range-sum-query-immutable) |
 <!---LeetCode Topics End-->
