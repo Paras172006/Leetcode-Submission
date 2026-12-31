@@ -68,6 +68,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0219-contains-duplicate-ii](https://github.com/Paras172006/Leetcode-Submission/tree/master/0219-contains-duplicate-ii) |
 | [0303-range-sum-query-immutable](https://github.com/Paras172006/Leetcode-Submission/tree/master/0303-range-sum-query-immutable) |
 | [0542-01-matrix](https://github.com/Paras172006/Leetcode-Submission/tree/master/0542-01-matrix) |
+| [0560-subarray-sum-equals-k](https://github.com/Paras172006/Leetcode-Submission/tree/master/0560-subarray-sum-equals-k) |
 | [0643-maximum-average-subarray-i](https://github.com/Paras172006/Leetcode-Submission/tree/master/0643-maximum-average-subarray-i) |
 | [0695-max-area-of-island](https://github.com/Paras172006/Leetcode-Submission/tree/master/0695-max-area-of-island) |
 | [0733-flood-fill](https://github.com/Paras172006/Leetcode-Submission/tree/master/0733-flood-fill) |
@@ -108,6 +109,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0209-minimum-size-subarray-sum](https://github.com/Paras172006/Leetcode-Submission/tree/master/0209-minimum-size-subarray-sum) |
 | [0303-range-sum-query-immutable](https://github.com/Paras172006/Leetcode-Submission/tree/master/0303-range-sum-query-immutable) |
+| [0560-subarray-sum-equals-k](https://github.com/Paras172006/Leetcode-Submission/tree/master/0560-subarray-sum-equals-k) |
 | [1004-max-consecutive-ones-iii](https://github.com/Paras172006/Leetcode-Submission/tree/master/1004-max-consecutive-ones-iii) |
 ## Backtracking
 |  |
@@ -165,6 +167,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0133-clone-graph](https://github.com/Paras172006/Leetcode-Submission/tree/master/0133-clone-graph) |
 | [0219-contains-duplicate-ii](https://github.com/Paras172006/Leetcode-Submission/tree/master/0219-contains-duplicate-ii) |
 | [0424-longest-repeating-character-replacement](https://github.com/Paras172006/Leetcode-Submission/tree/master/0424-longest-repeating-character-replacement) |
+| [0560-subarray-sum-equals-k](https://github.com/Paras172006/Leetcode-Submission/tree/master/0560-subarray-sum-equals-k) |
 | [0567-permutation-in-string](https://github.com/Paras172006/Leetcode-Submission/tree/master/0567-permutation-in-string) |
 | [0904-fruit-into-baskets](https://github.com/Paras172006/Leetcode-Submission/tree/master/0904-fruit-into-baskets) |
 ## Union-Find
